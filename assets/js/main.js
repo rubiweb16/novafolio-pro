@@ -1,0 +1,1 @@
+const nav=document.getElementById("nav");window.addEventListener("scroll",()=>nav.classList.toggle("scrolled",scrollY>30));document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",()=>{const m=document.querySelector(".navbar-collapse");if(m.classList.contains("show"))bootstrap.Collapse.getOrCreateInstance(m).hide()}));
